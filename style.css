@@ -1,0 +1,75 @@
+body{
+    background-color: rgb(239, 234, 234);
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif 
+}
+
+.header{
+    text-align: center;
+}
+
+
+.avatar{
+width: 100px;
+text-align:center
+
+}
+
+.header__title{
+    font: size 25px;
+
+}
+
+.header__subtitle{
+    color: brown;
+    
+
+}
+
+.skills ol{ 
+    list-style: none;
+}
+
+main{
+    border: 2px solid rgb(3, 0, 9);
+    text-align:center
+}
+
+
+.separator{
+ width: 50%;
+ height: 3px;
+ background-color: ;
+}
+
+.video iframe{
+    text-align: center;
+    width: 800px;
+    height: 490px;
+}
+
+.ed__table{
+  border-collapse: collapse; 
+  width: 100%; 
+}
+
+.ed__table th, .ed__table td{
+    border: 1px solid black;
+    padding: 10px;
+}
+
+.quote{
+    font-size: 32px;
+}
+
+.form
+    width: 600px;
+    margin: 0 auto;
+}
+.form__control{
+    width: 100%;
+  }
+
+  .form_submit{
+    display: block;
+    margin: 0 auto;    
+  }
